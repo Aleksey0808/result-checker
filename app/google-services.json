@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289637829113",
+    "project_id": "one-way-win-tracker",
+    "storage_bucket": "one-way-win-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289637829113:android:dc150919588a0db8255528",
+        "android_client_info": {
+          "package_name": "com.ooneewayywiiinttracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAssBlFeM9yMTQYUEK2aM2rn3mxnDFpYIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
